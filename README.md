@@ -74,6 +74,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://bengaluru.rent](https://bengaluru.rent) : bengaluru.rent is a free, anonymous, crowdsourced map that lets Bangalore renters share real rental prices and connect directly with landlords or flatmates without broker fees.
 * [Bird Identifier by Picture](https://birdfinder.app/) : Bird Identifier by Picture Online Free——AI Bird Identification
 * [https://bestmcserverlist.net/tools](https://bestmcserverlist.net/tools) : Free browser tools for Minecraft server owners: MOTD generator with live preview, 64x64 server icon maker, chest-menu GUI maker for DeluxeMenus and a rank prefix generator. No signup. :free:
+* [https://billsmith.app](https://billsmith.app/) : Free invoice, estimate and receipt maker for tradespeople and freelancers, with UK VAT, CIS and US sales tax, plus 48 trade calculators (concrete, paint, mulch, markup). PDF or Word, no signup. :free:
  
 
 ## C :
